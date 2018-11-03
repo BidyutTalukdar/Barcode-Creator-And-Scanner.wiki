@@ -15,7 +15,11 @@ Use_GPS-> For Finding the current location using GPS
 Procedure
 
 1.Install the app (Barcode.apk) only for android devices
+***
+
 2. Import the appdata.sql to your server and database name should be mydb(Technically mydb is a relation and appdata.sql is a table)
+***
+
 3. Make a file on your PC and paste the remain files (seller.php, savedata.php,coursescl.php,dbconnect.php) into it and start your server
 
-Your mobile and PC should be connected to the same network
+> Your mobile and PC should be connected to the same network> 
