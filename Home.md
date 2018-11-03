@@ -14,7 +14,7 @@ Use_GPS-> For Finding the current location using GPS
 
 Procedure
 
-1.Install the app (Barcode.apk) only for android devices
+1. Install the app (Barcode.apk) only for android devices
 ***
 
 2. Import the appdata.sql to your server and database name should be mydb(Technically mydb is a relation and appdata.sql is a table)
