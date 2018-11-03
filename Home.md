@@ -1,4 +1,4 @@
-Welcome to the Barcode-Creator-And-Scanner wiki!
+**Welcome to the Barcode-Creator-And-Scanner wiki!**
 We have started to work on this program Taking an idea of handling
 the collect piece of data with the help of Barcode and along with this, we can do data manipulation also.
 
@@ -21,5 +21,7 @@ Procedure
 ***
 
 3. Make a file on your PC and paste the remain files (seller.php, savedata.php,coursescl.php,dbconnect.php) into it and start your server
+***
 
-> Your mobile and PC should be connected to the same network> 
+
+> Your mobile and PC should be connected to the same network
