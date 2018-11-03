@@ -1,12 +1,12 @@
 Welcome to the Barcode-Creator-And-Scanner wiki!
-Target -> We have started to work on this program Taking an idea of handling
-the collect piece of data with the help of Bar code and along with this we can do data manipulation also.
+We have started to work on this program Taking an idea of handling
+the collect piece of data with the help of Barcode and along with this, we can do data manipulation also.
 
-It is like app that will scan the bar code save the data in editable form as well as display the data and also it
+It is like an app that will scan the barcode save the data in editable form as well as display the data and also it
 has an option for sending the data to the main server where we can visualize the data.
 
-Our app contains 7 fields Barcodeinfo,Name, Price, Address, Color, Weight, and Size.
-Below the Fields it has Buttons Save, Sends and Use_GPS
+Our app contains 7 fields Barcodeinfo, Name, Price, Address, Color, Weight, and Size.
+Below the Fields, it has Buttons Save, Sends and Use_GPS
 Purpose of this Buttons
 Save-> To save the data into the app database
 Send-> To send data to the server database
@@ -18,3 +18,4 @@ Procedure
 2. Import the appdata.sql to your server and database name should be mydb(Technically mydb is a relation and appdata.sql is a table)
 3. Make a file on your PC and paste the remain files (seller.php, savedata.php,coursescl.php,dbconnect.php) into it and start your server
 
+Your mobile and PC should be connected to the same network
