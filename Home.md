@@ -6,7 +6,7 @@ has an option for sending the data to the main server where we can visualize the
 
 Our app contains 7 fields Barcodeinfo, Name, Price, Address, Color, Weight, and Size.
 Below the Fields, it has Buttons Save, Sends and Use_GPS
-Purpose of this Buttons
+Purpose of this Button
 Save-> To save the data into the app database
 Send-> To send data to the server database
 Use_GPS-> For Finding the current location using GPS
